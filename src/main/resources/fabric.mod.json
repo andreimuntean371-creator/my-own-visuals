@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "stellar_menu",
+  "version": "1.0.0",
+  "name": "Stellar Menu",
+  "description": "A sleek, dark, starfield main menu.",
+  "environment": "client",
+  "entrypoints": { "client": ["stellar.StellarMenu"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
